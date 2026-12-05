@@ -1,0 +1,386 @@
+{
+  "assertions": [
+    {
+      "name": "内置台阶 4 个",
+      "ok": true,
+      "detail": "实际 4"
+    },
+    {
+      "name": "内置岩性 4 个",
+      "ok": true,
+      "detail": "实际 4"
+    },
+    {
+      "name": "炮孔表 24 行（A 方案 3×8）",
+      "ok": true,
+      "detail": "实际 24"
+    },
+    {
+      "name": "网路节点 24 / 延时输入 24",
+      "ok": true,
+      "detail": "24/24"
+    },
+    {
+      "name": "网路质量评估卡存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WebGPU 适配器为 NVIDIA/可用",
+      "ok": true,
+      "detail": "{\"webgpu\":true,\"vendor\":\"nvidia\",\"architecture\":\"ampere\",\"device\":\"\",\"description\":\"\"}"
+    },
+    {
+      "name": "WebGPU 真实渲染（画布非黑）",
+      "ok": true,
+      "detail": "{\"corner\":[14,17,22],\"center\":[113,104,89],\"mid\":[60,55,48],\"urlLen\":1199694}"
+    },
+    {
+      "name": "5 万岩块 FPS 均值 ≥ 30",
+      "ok": true,
+      "detail": "avg=60.1 min=60"
+    },
+    {
+      "name": "UI 延时链路：齐发预设写入成功",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "种子数据：齐发飞石 > 逐孔飞石",
+      "ok": true,
+      "detail": "54.615230560302734 vs 43.244503021240234"
+    },
+    {
+      "name": "种子数据：齐发大块率 > 逐孔",
+      "ok": true,
+      "detail": "12% vs 0.6%"
+    },
+    {
+      "name": "种子数据：逐孔顺序造成 x 向偏斜",
+      "ok": true,
+      "detail": "cx=-9.005893509511552"
+    },
+    {
+      "name": "种子数据：花岗岩飞石最远（>70m）",
+      "ok": true,
+      "detail": "82.23805236816406m"
+    },
+    {
+      "name": "种子数据：所有方案 50000 岩块堆积完成",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "分析页 8+ 指标卡与 3 图表",
+      "ok": true,
+      "detail": "canvas=3 解读=5"
+    },
+    {
+      "name": "对比页 3 方案表 + 敏感性结论",
+      "ok": true,
+      "detail": "rows=3"
+    },
+    {
+      "name": "无页面未捕获异常",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无 WebGPU/JS 控制台错误",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "fps": {
+    "avg": 60.1,
+    "min": 60,
+    "maxFrameMs": 16.67,
+    "samples": [
+      {
+        "t": 0.51,
+        "fps": 60.7,
+        "frameMs": 16.6,
+        "settled": 58,
+        "flying": 49942,
+        "sim": 0.48,
+        "fly": 4.6
+      },
+      {
+        "t": 1.01,
+        "fps": 60.2,
+        "frameMs": 16.66,
+        "settled": 625,
+        "flying": 49375,
+        "sim": 0.98,
+        "fly": 11.8
+      },
+      {
+        "t": 1.51,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 2617,
+        "flying": 47383,
+        "sim": 1.48,
+        "fly": 20.6
+      },
+      {
+        "t": 2,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 11150,
+        "flying": 38850,
+        "sim": 1.98,
+        "fly": 29.3
+      },
+      {
+        "t": 2.5,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 25222,
+        "flying": 24778,
+        "sim": 2.48,
+        "fly": 37.4
+      },
+      {
+        "t": 3,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 36787,
+        "flying": 13213,
+        "sim": 2.98,
+        "fly": 43.3
+      },
+      {
+        "t": 3.5,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 43810,
+        "flying": 6190,
+        "sim": 3.48,
+        "fly": 48.8
+      },
+      {
+        "t": 4,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 47517,
+        "flying": 2483,
+        "sim": 3.98,
+        "fly": 52.3
+      },
+      {
+        "t": 4.5,
+        "fps": 60,
+        "frameMs": 16.66,
+        "settled": 49259,
+        "flying": 741,
+        "sim": 4.48,
+        "fly": 53.9
+      },
+      {
+        "t": 5,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 49821,
+        "flying": 179,
+        "sim": 4.98,
+        "fly": 57.6
+      },
+      {
+        "t": 5.5,
+        "fps": 60,
+        "frameMs": 16.66,
+        "settled": 49955,
+        "flying": 45,
+        "sim": 5.48,
+        "fly": 59
+      },
+      {
+        "t": 6,
+        "fps": 60,
+        "frameMs": 16.67,
+        "settled": 49996,
+        "flying": 4,
+        "sim": 5.98,
+        "fly": 59
+      }
+    ]
+  },
+  "gpu": {
+    "webgpu": true,
+    "vendor": "nvidia",
+    "architecture": "ampere",
+    "device": "",
+    "description": ""
+  },
+  "metrics": {
+    "design-a-instant": {
+      "id": "design-a-instant",
+      "name": "A1 灰岩台阶·齐发对照",
+      "flyrockMax": 54.615230560302734,
+      "warningRadius": 70,
+      "pileLengthX": 80,
+      "pileWidthZ": 63,
+      "pileMaxHeight": 9.121513366699219,
+      "pileVolume": 4316.760030163452,
+      "swellFactor": 1.4193892144634666,
+      "centroidX": 0.32712719303825327,
+      "centroidZ": 21.877353839228196,
+      "centroidToeOffset": 17.97831748443332,
+      "frontSlope": 37.00000881056172,
+      "backSlope": 37.01728825733616,
+      "p50mm": 627,
+      "p80mm": 891,
+      "oversizePct": 12,
+      "rrN": 1.2995,
+      "rrXc": 0.27209405100688927,
+      "computeMs": 2435,
+      "relaxPasses": 160,
+      "simDuration": 6.358333333333439
+    },
+    "design-a-seq": {
+      "id": "design-a-seq",
+      "name": "A2 灰岩台阶·逐孔25ms",
+      "flyrockMax": 43.244503021240234,
+      "warningRadius": 55,
+      "pileLengthX": 60,
+      "pileWidthZ": 59,
+      "pileMaxHeight": 11.936347961425781,
+      "pileVolume": 4317.643970914651,
+      "swellFactor": 1.4196798620694742,
+      "centroidX": -9.005893509511552,
+      "centroidZ": 9.918992839980557,
+      "centroidToeOffset": 6.019956485185681,
+      "frontSlope": 36.81147937798221,
+      "backSlope": 37.07901305529351,
+      "p50mm": 452,
+      "p80mm": 616,
+      "oversizePct": 0.6,
+      "rrN": 1.5235,
+      "rrXc": 0.2387338608451251,
+      "computeMs": 1469,
+      "relaxPasses": 160,
+      "simDuration": 6.133333333333428
+    },
+    "design-a-row": {
+      "id": "design-a-row",
+      "name": "A3 灰岩台阶·排间75ms",
+      "flyrockMax": 53.1285285949707,
+      "warningRadius": 70,
+      "pileLengthX": 64,
+      "pileWidthZ": 61,
+      "pileMaxHeight": 10.550615310668945,
+      "pileVolume": 4317.270931463689,
+      "swellFactor": 1.4195572033695314,
+      "centroidX": 0.2322361073941861,
+      "centroidZ": 21.19771409804079,
+      "centroidToeOffset": 17.298677743245914,
+      "frontSlope": 37.0001501519651,
+      "backSlope": 37.0360251492798,
+      "p50mm": 451,
+      "p80mm": 615,
+      "oversizePct": 0.5,
+      "rrN": 1.5235,
+      "rrXc": 0.2387338608451251,
+      "computeMs": 1969,
+      "relaxPasses": 160,
+      "simDuration": 6.208333333333432
+    },
+    "design-b-granite": {
+      "id": "design-b-granite",
+      "name": "B 花岗岩高台阶·排间90ms",
+      "flyrockMax": 82.23805236816406,
+      "warningRadius": 105,
+      "pileLengthX": 88,
+      "pileWidthZ": 90.5,
+      "pileMaxHeight": 12.548876762390137,
+      "pileVolume": 8028.026051834691,
+      "swellFactor": 1.4196633795650293,
+      "centroidX": 0.32638432374367515,
+      "centroidZ": 32.0984252022283,
+      "centroidToeOffset": 28.358505159580588,
+      "frontSlope": 37.000035917172966,
+      "backSlope": 37.006076337019,
+      "p50mm": 911,
+      "p80mm": 1287,
+      "oversizePct": 41.5,
+      "rrN": 1.3140000000000003,
+      "rrXc": 0.3983838497533489,
+      "computeMs": 2486,
+      "relaxPasses": 160,
+      "simDuration": 8.383333333333498
+    },
+    "design-c-sandstone": {
+      "id": "design-c-sandstone",
+      "name": "C 砂岩双自由面·斜线30ms",
+      "flyrockMax": 36.3695068359375,
+      "warningRadius": 50,
+      "pileLengthX": 53.5,
+      "pileWidthZ": 48.5,
+      "pileMaxHeight": 10.559666633605957,
+      "pileVolume": 2360.7436552317813,
+      "swellFactor": 1.4193985421066508,
+      "centroidX": -5.983310947763864,
+      "centroidZ": 3.8852262601281904,
+      "centroidToeOffset": -1.4318680564865973,
+      "frontSlope": 37.00949107272953,
+      "backSlope": 37.15019459856851,
+      "p50mm": 245,
+      "p80mm": 326,
+      "oversizePct": 0,
+      "rrN": 1.7305000000000001,
+      "rrXc": 0.14890489940633436,
+      "computeMs": 1029,
+      "relaxPasses": 160,
+      "simDuration": 5.741666666666742
+    },
+    "design-d-jointed-instant": {
+      "id": "design-d-jointed-instant",
+      "name": "D1 节理灰岩·齐发对照",
+      "flyrockMax": 48.68415451049805,
+      "warningRadius": 65,
+      "pileLengthX": 78.5,
+      "pileWidthZ": 66.5,
+      "pileMaxHeight": 13.616406440734863,
+      "pileVolume": 9639.558879852295,
+      "swellFactor": 1.419853954540838,
+      "centroidX": 0.15824128537564514,
+      "centroidZ": 13.278618015183206,
+      "centroidToeOffset": 10.104732362430834,
+      "frontSlope": 37.00868968271747,
+      "backSlope": 37.16958391327943,
+      "p50mm": 355,
+      "p80mm": 480,
+      "oversizePct": 0,
+      "rrN": 1.5710000000000002,
+      "rrXc": 0.19314799470605457,
+      "computeMs": 1794,
+      "relaxPasses": 160,
+      "simDuration": 7.508333333333496
+    },
+    "design-d-jointed-seq": {
+      "id": "design-d-jointed-seq",
+      "name": "D2 节理灰岩·逐孔20ms",
+      "flyrockMax": 40.35502624511719,
+      "warningRadius": 55,
+      "pileLengthX": 66,
+      "pileWidthZ": 64,
+      "pileMaxHeight": 19.549470901489258,
+      "pileVolume": 9639.931631719694,
+      "swellFactor": 1.4199088588388027,
+      "centroidX": -4.723265065446616,
+      "centroidZ": 0.5734008039379688,
+      "centroidToeOffset": -2.6004848488144026,
+      "frontSlope": 41.952363746202906,
+      "backSlope": 44.38372658954916,
+      "p50mm": 272,
+      "p80mm": 361,
+      "oversizePct": 0,
+      "rrN": 1.7950000000000002,
+      "rrXc": 0.1694670145122088,
+      "computeMs": 982,
+      "relaxPasses": 160,
+      "simDuration": 6.633333333333453
+    }
+  }
+}

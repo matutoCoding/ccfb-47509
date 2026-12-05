@@ -1,0 +1,20 @@
+{
+  "name": "bench-blast-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "露天铁矿台阶爆破仿真：TypeScript + WebGPU，自研破碎/抛掷物理，IndexedDB 设计存储",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --port 5199 --host 127.0.0.1",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.60",
+    "puppeteer-core": "^24.10.2",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
