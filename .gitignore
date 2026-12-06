@@ -13,6 +13,14 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
 __pycache__/
 .venv/
 venv/
+
+# 本地校验产物
+scripts/.sim-check.mjs
+scripts/shots/
+scripts/dev-server.log
+*.local
+tmpnpm-cache/

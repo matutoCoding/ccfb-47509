@@ -1,0 +1,18 @@
+{
+  "name": "bench-blast-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "bench": "esbuild scripts/sim-check.ts --bundle --platform=node --format=esm --outfile=scripts/.sim-check.mjs && node scripts/.sim-check.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.51",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
